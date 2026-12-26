@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Aguasto Research is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://aguasto.com/
+Aguasto Research provides dedicated GPU clusters and AI infrastructure services in the United States. It enables customers to plan, compare, and request custom GPU hardware solutions for AI training, inference, scientific computing, and enterprise workloads. The platform offers detailed cost estimates, site readiness assessments, and workload acceptance reviews, helping organizations accelerate AI development with scalable, high-performance compute resources.
+
+**Areas:** Company · AI · GPU · Cloud · Infrastructure
+
+## Aguasto Research on APIs.io
+
+Everything profiled for Aguasto Research is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aguasto-com/](https://apis.io/providers/aguasto-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (10)
+
+- [Aguasto Research Agent API](https://apis.io/apis/aguasto-com/aguasto-com-agent-api/) — The Agent API from Aguasto Research, for agent.
+- [Aguasto Research Agents API](https://apis.io/apis/aguasto-com/aguasto-com-agents-api/) — The Agents API from Aguasto Research, for agents.
+- [Aguasto Research Ask API](https://apis.io/apis/aguasto-com/aguasto-com-ask-api/) — The Ask API from Aguasto Research, for ask.
+- [Aguasto Research Calculate API](https://apis.io/apis/aguasto-com/aguasto-com-calculate-api/) — The Calculate API from Aguasto Research, for calculate.
+- [Aguasto Research Catalog API](https://apis.io/apis/aguasto-com/aguasto-com-catalog-api/) — The Catalog API from Aguasto Research, for catalog.
+- [Aguasto Research Exports API](https://apis.io/apis/aguasto-com/aguasto-com-exports-api/) — The Exports API from Aguasto Research, for exports.
+- [Aguasto Research Gpu Products API](https://apis.io/apis/aguasto-com/aguasto-com-gpu-products-api/) — The Gpu Products API from Aguasto Research, for gpu products.
+- [Aguasto Research Oauth2 API](https://apis.io/apis/aguasto-com/aguasto-com-oauth2-api/) — The Oauth2 API from Aguasto Research, for oauth2.
+- [Aguasto Research Pages API](https://apis.io/apis/aguasto-com/aguasto-com-pages-api/) — The Pages API from Aguasto Research, for pages.
+- [Aguasto Research Sandbox API](https://apis.io/apis/aguasto-com/aguasto-com-sandbox-api/) — The Sandbox API from Aguasto Research, for sandbox.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Aguasto Research Agentic Access](https://apis.io/agentic-access/aguasto-com/aguasto-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aguasto Com Context](https://apis.io/jsonld/aguasto-com/aguasto-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aguasto Research API Rules](https://apis.io/rules/aguasto-com/aguasto-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Aguasto Research Authentication](https://apis.io/security/aguasto-com/aguasto-com-authentication/)
+- [Aguasto Research Domain Security](https://apis.io/security/aguasto-com/aguasto-com-domain-security/)
+- [Aguasto Research Vulnerability Disclosure](https://apis.io/security/aguasto-com/aguasto-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Aguasto Research Plans Pricing](https://apis.io/plans/aguasto-com/aguasto-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Aguasto Research Rate Limits](https://apis.io/rate-limits/aguasto-com/aguasto-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://aguasto.com/)
+- [Documentation](https://docs.aguasto.com/)
+- [Getting started](https://docs.aguasto.com/quickstart)
+- [API reference](https://docs.aguasto.com/api-reference/read-eligible-console-offers)
+- [Pricing](https://www.aguasto.com/pricing)
+- [Support](https://www.aguasto.com/support)
+- [Changelog](https://www.aguasto.com/changelog)
+- [Blog](https://www.aguasto.com/blog)
+- [Security](https://www.aguasto.com/security)
+- [Trust centre](https://www.aguasto.com/trust)
+- [Terms of service](https://www.aguasto.com/terms)
+- [Privacy policy](https://www.aguasto.com/privacy)
+- [Status](https://www.aguasto.com/status)
+
+## API Evangelist rating
+
+**Kin Score 73.6** — exemplar · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 60.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 75.7 |
+| Developer ergonomics | 78.4 |
+| Access clarity | 65.5 |
+
+**Agent readiness 63.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | partial |
+
+**Regulatory alignment 34.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aguasto-com/](https://apis.io/providers/aguasto-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Aguasto Research: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aguasto-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
