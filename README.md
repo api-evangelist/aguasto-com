@@ -74,7 +74,6 @@ Everything profiled for Aguasto Research is published on APIs.io rather than in 
 
 ### APIs (10)
 
-- [Aguasto Research Agent API](https://apis.io/apis/aguasto-com/aguasto-com-agent-api/) — The Agent API from Aguasto Research, for agent.
 - [Aguasto Research Agents API](https://apis.io/apis/aguasto-com/aguasto-com-agents-api/) — The Agents API from Aguasto Research, for agents.
 - [Aguasto Research Ask API](https://apis.io/apis/aguasto-com/aguasto-com-ask-api/) — The Ask API from Aguasto Research, for ask.
 - [Aguasto Research Calculate API](https://apis.io/apis/aguasto-com/aguasto-com-calculate-api/) — The Calculate API from Aguasto Research, for calculate.
@@ -84,6 +83,7 @@ Everything profiled for Aguasto Research is published on APIs.io rather than in 
 - [Aguasto Research Oauth2 API](https://apis.io/apis/aguasto-com/aguasto-com-oauth2-api/) — The Oauth2 API from Aguasto Research, for oauth2.
 - [Aguasto Research Pages API](https://apis.io/apis/aguasto-com/aguasto-com-pages-api/) — The Pages API from Aguasto Research, for pages.
 - [Aguasto Research Sandbox API](https://apis.io/apis/aguasto-com/aguasto-com-sandbox-api/) — The Sandbox API from Aguasto Research, for sandbox.
+- [Aguasto Research Agent API](https://apis.io/apis/aguasto-com/aguasto-com-agent-api/) — The Agent API from Aguasto Research, for agent.
 
 ### Published properties
 
@@ -94,6 +94,15 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Aguasto Research Agentic Access](https://apis.io/agentic-access/aguasto-com/aguasto-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GpuAvailability](https://apis.io/schemas/aguasto-com/aguasto-com-gpu-availability/)
+- [GpuPricing](https://apis.io/schemas/aguasto-com/aguasto-com-gpu-pricing/)
+- [GpuProductDetails](https://apis.io/schemas/aguasto-com/aguasto-com-gpu-product-details/)
+- [GpuProductList](https://apis.io/schemas/aguasto-com/aguasto-com-gpu-product-list/)
 
 #### JSON-LD (1)
 
@@ -147,25 +156,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 73.6** — exemplar · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 70.6** — exemplar · rubric 0.43.0 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 60.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 75.7 |
-| Developer ergonomics | 78.4 |
-| Access clarity | 65.5 |
+| Contract quality | 70.4 |
+| Contract governance | 22.0 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 80.8 |
+| Access clarity | 68.1 |
 
-**Agent readiness 63.2** — agent-native
+**Agent readiness 55.4** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
